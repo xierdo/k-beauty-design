@@ -1,0 +1,4 @@
+interface:
+  display_name: "韩系美妆制图"
+  short_description: "从七类韩国美妆设计参考中挑选构图和光线，创作商品图与详情页组图"
+  default_prompt: "使用 $k-beauty-design，为我的发膜设计一套韩系电商主图与质地特写。"
